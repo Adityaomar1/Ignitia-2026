@@ -1,21 +1,20 @@
 function EventCard({ event }) {
   return (
-    <div className="bg-white/10 p-6 rounded-xl hover:scale-105 transition">
-      <h3 className="text-2xl font-bold mb-2 text-pink-400">
-        {event.title}
-      </h3>
+    <div className="bg-white/10 rounded-xl overflow-hidden">
+      <img
+        src={event.image}
+        alt={event.title}
+        className="h-48 w-full object-cover"
+      />
 
-      <p className="text-sm uppercase tracking-wide mb-2 text-gray-300">
-        {event.category}
-      </p>
-
-      <p className="text-gray-200">
-        {event.description}
-      </p>
-
-      <button className="mt-4 px-5 py-2 bg-pink-500 rounded-full hover:bg-pink-600 transition">
-        Register
-      </button>
+      <div className="p-5">
+        <h3 className="text-xl font-bold text-pink-400">
+          {event.title}
+        </h3>
+        <p className="text-gray-300 mt-2">
+          {event.description}
+        </p>
+      </div>
     </div>
   );
 }
